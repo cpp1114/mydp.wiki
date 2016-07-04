@@ -1,12 +1,12 @@
 https://apps.topcoder.com/forums/?module=Thread&threadID=700080&start=0
 
-## **Basic dp tutorial;**
+### Basic dp tutorial;
 https://apps.topcoder.com/forums/?module=Thread&threadID=700080&start=0
-The best tutorial;
+### The best tutorial;
 https://www.topcoder.com/community/data-science/data-science-tutorials/dynamic-programming-from-novice-to-advanced/
 
 
-## further studies;
+### further studies;
 https://apps.topcoder.com/forums/?module=Thread&threadID=697369&start=0&mc=22#1327576
 https://apps.topcoder.com/forums/?module=Thread&threadID=643949&start=0&mc=5#1111532
 https://apps.topcoder.com/forums/?module=Thread&threadID=697925&start=0&mc=10#1330091
