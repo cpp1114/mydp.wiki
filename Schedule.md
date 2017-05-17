@@ -1,5 +1,6 @@
-* 1. Dont repeat your mistakes
-* 2. Create Notes
+* Dont repeat your mistakes
+* Create Notes
+* I will correct my wrong doings with hard work.
 --------------------
 17M - 15J
 * > C++ revise
