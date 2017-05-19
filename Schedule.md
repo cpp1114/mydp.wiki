@@ -1,6 +1,7 @@
-* I dont repeat my mistakes
+* I don't repeat my mistakes
 * I will correct my mistakes by working really hard.
 * Create Notes
+* I have no fear of future. I have a lot of patience.
 --------------------
 17M - 15J
 * > C++ revise
