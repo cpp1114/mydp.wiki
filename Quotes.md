@@ -1,0 +1,1 @@
+Skills Over Plans - The more skilled you are the more opportunities will be presented to you, the less you need a rigid plan. Develop your skills so you can acquire more career capital, which will make it easier to live the life that you want
