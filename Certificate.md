@@ -1,0 +1,1 @@
+Get 1 credential every 3 months
