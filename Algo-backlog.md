@@ -1,7 +1,5 @@
 ### DP REV 5 APR
-**======================================================================================**
-**dp**
-**======================================================================================**
+
 * https://www.geeksforgeeks.org/ugly-numbers/
 * https://www.geeksforgeeks.org/dynamic-programming-set-13-cutting-a-rod/
 
