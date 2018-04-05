@@ -1,3 +1,13 @@
+### DP REV 5 APR
+**======================================================================================**
+**dp**
+**======================================================================================**
+* https://www.geeksforgeeks.org/ugly-numbers/
+* https://www.geeksforgeeks.org/dynamic-programming-set-13-cutting-a-rod/
+
+
+* LONGEST COMMON SUBSTRING DP -- learn it using dp table
+* LOGEST COMMON SUBSEQUENCE DP -- learn it using dp table
 
 ### STRING REV 04-APR
 * https://www.geeksforgeeks.org/find-the-smallest-window-in-a-string-containing-all-characters-of-another-string/
