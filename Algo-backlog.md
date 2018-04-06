@@ -1,3 +1,10 @@
+### DP Rev 06 APR
+* https://www.geeksforgeeks.org/dynamic-programming/
+* ??? https://www.geeksforgeeks.org/maximum-sum-pairs-specific-difference/
+* https://www.geeksforgeeks.org/maximum-subsequence-sum-such-that-no-three-are-consecutive/
+* https://www.geeksforgeeks.org/friends-pairing-problem/
+* https://www.geeksforgeeks.org/dynamic-programming-set-11-egg-dropping-puzzle/
+
 ### DP REV 5 APR
 
 * https://www.geeksforgeeks.org/ugly-numbers/
