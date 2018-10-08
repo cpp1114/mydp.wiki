@@ -1,3 +1,16 @@
+- dataengineeringpodcast
+https://www.dataengineeringpodcast.com/
+- architechtshow.com
+http://architechtshow.com/
+- the-airflow-podcast (specific to Airflow which you should probably take a look on)
+https://soundcloud.com/the-airflow-podcast
+- distributed data show
+https://academy.datastax.com/weekly-show
+- IBM Big data & Analytics Hub
+http://www.ibmbigdatahub.com/podcasts
+- Software engineering daily (I filter by the data and distr. systems related stuff)
+https://softwareengineeringdaily.com/
+
 ****https://www.educative.io/collection/page/5668639101419520/5649050225344512/5673385510043648
 
 **https://github.com/checkcheckzz/system-design-interview**
