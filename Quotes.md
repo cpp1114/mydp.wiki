@@ -1,3 +1,19 @@
+## ====================================
+First of all, set your goals, make a plan and work towards it. 
+
+Never ever give up for anything until you succeed.
+
+You may wish for anything, there is no limit to what you wish for in your 
+life… but you’ll only get what you deserve. This is a universal fact.
+
+Try to imagine that you have already succeeded at least once 
+or twice a day.
+
+If you set a goal don’t compromise it for anything. Once you start compromising , 
+then it will become your habit and you’ll be average throughout your life.
+## ====================================
+
+
 **Skills Over Plans** - The more skilled you are the more opportunities will be presented to you, the less you need a rigid plan. Develop your skills so you can acquire more career capital, which will make it easier to live the life that you want
 
 THERE IS **NO OTHER OPTION EXCEPT EXCELLENCE**....LIFE IS VERY ORDINARY WITHOUT THAT.
