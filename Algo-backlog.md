@@ -1,3 +1,50 @@
+### REV TILL 11 JAN
+>> https://www.geeksforgeeks.org/find-all-possible-trees-with-given-inorder-traversal/
+>> https://www.geeksforgeeks.org/inorder-tree-traversal-without-recursion/
+>> stack, state related traversal of a binary tree.
+void traverse(node *tree)
+{
+	if (tree == nullptr)
+		return;
+
+	stnode nd(tree, 1);
+	stack<stnode> st;
+	st.push(nd);
+
+	while (st.empty() == false)
+	{
+		stnode cur = st.top();
+		st.pop();
+		if (cur.cur == nullptr)
+			continue;
+		
+		switch (cur.state)
+		{
+		case 1:
+			st.push(stnode(cur.cur, 2));
+			st.push(stnode(cur.cur->l, 1));
+			break;
+		case 2:
+			st.push(stnode(cur.cur, 3));
+			cout<<cur.cur->d <<" ";
+			break;
+		case 3:
+			st.push(stnode(cur.cur->r, 1));
+			break;
+		}
+	}
+}
+
+>> https://www.geeksforgeeks.org/construct-a-special-tree-from-given-preorder-traversal/
+>> https://www.geeksforgeeks.org/maximum-sum-nodes-binary-tree-no-two-adjacent/
+>> https://www.geeksforgeeks.org/diameter-of-a-binary-tree/
+
+DYNAMIC PROG:
+
+https://www.geeksforgeeks.org/friends-pairing-problem/
+
+
+
 ### DP Rev 06 APR
 * https://www.geeksforgeeks.org/dynamic-programming/
 * ??? https://www.geeksforgeeks.org/maximum-sum-pairs-specific-difference/
