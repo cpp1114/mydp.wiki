@@ -1,6 +1,6 @@
 ### Link to CS courses (all video courses)
 http://www.infocobuild.com/education/audio-video-courses/computer-science/computer-science.html
-
+# Parallel programming : http://www.infocobuild.com/education/audio-video-courses/computer-science/cs267-spring2015-berkeley.html
 ### Links about Browser Internals
 https://developers.google.com/web/updates/2012/04/Round-up-of-Web-Browser-Internals-Resources
 
