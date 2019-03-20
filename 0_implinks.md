@@ -11,4 +11,5 @@ https://dzone.com/articles/top-5-books-to-learn-spring-boot-and-spring-cloud
 ### computer graphics
 * thebennybox youtube channel
 * very good exp. of pipeline = https://www.youtube.com/watch?v=y-ITpWiwqr8
-* NOT SO GOOD https://www.youtube.com/watch?v=0PTBOX1HHIo
+* https://www.youtube.com/watch?v=qHpKfrkpt4c
+* www.shaderdev.com
