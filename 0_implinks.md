@@ -13,3 +13,6 @@ https://dzone.com/articles/top-5-books-to-learn-spring-boot-and-spring-cloud
 * very good exp. of pipeline = https://www.youtube.com/watch?v=y-ITpWiwqr8
 * https://www.youtube.com/watch?v=qHpKfrkpt4c
 * www.shaderdev.com
+
+### high performance computing
+* UDACITY : https://in.udacity.com/course/high-performance-computing--ud281
