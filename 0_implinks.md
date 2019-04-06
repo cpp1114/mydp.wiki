@@ -1,3 +1,8 @@
+### GIT TUTORIALS
+* https://hackr.io/tutorials/learn-git
+* http://think-like-a-git.net/
+
+
 ### Link to CS courses (all video courses)
 http://www.infocobuild.com/education/audio-video-courses/computer-science/computer-science.html
 * Parallel programming : http://www.infocobuild.com/education/audio-video-courses/computer-science/cs267-spring2015-berkeley.html
