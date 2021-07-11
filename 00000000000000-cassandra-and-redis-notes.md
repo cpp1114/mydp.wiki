@@ -13,6 +13,7 @@ Map<row_id, map<column_name, value>>
 - Secondary indexes should be used cautiously as they exist on one node and the read request is sent to all nodes(from master node).This creates a performance penalty.Secondary indexes should also not be used when the column value updates frequently for a column which we want to index.
 - Process of data modelling; (awesome video - https://www.youtube.com/watch?v=4D39wJu5Too)
 - 1. find access patterns, 2. create denormalized tables for each access pattern, 3. bingo
+- Cassandra also supports BATCH (multiple statements grouped together to ensure those are executed together). There are no ACID guarantees, but the batch execution results are eventually consistent.
 ***
 - Storage components
 - When a data is written, it first goes to commit log, then to mem tableand then to sstable
