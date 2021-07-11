@@ -11,7 +11,7 @@ Map<row_id, map<column_name, value>>
 - Secondary indexes are stored in a separate column family(and those are not replicated to the other nodes)
 - Secondary indexes should be created on columns that don’t have high cardinality(possible unique values)
 - Secondary indexes should be used cautiously as they exist on one node and the read request is sent to all nodes(from master node).This creates a performance penalty.Secondary indexes should also not be used when the column value updates frequently for a column which we want to index.
-- Process of data modelling;
+- Process of data modelling; (awesome video - https://www.youtube.com/watch?v=4D39wJu5Too)
 - 1. find access patterns, 2. create denormalized tables for each access pattern, 3. bingo
 ***
 - Storage components
