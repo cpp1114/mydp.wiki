@@ -40,3 +40,7 @@ Redis:
 - provides transactions (group of commands are executed atomically and in isolation)
 - redis also supports pubsub
 - redis supports snapshots, you can take snapshots of the data
+
+***
+Modern app talk: https://www.youtube.com/watch?v=fuT1Ryez_WU
+(kafka, and cassandra)
