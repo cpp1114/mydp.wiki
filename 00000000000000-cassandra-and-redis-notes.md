@@ -42,5 +42,6 @@ Redis:
 - redis supports snapshots, you can take snapshots of the data
 
 ***
-Modern app talk: https://www.youtube.com/watch?v=fuT1Ryez_WU
+- Modern app talk: https://www.youtube.com/watch?v=fuT1Ryez_WU
 (kafka, and cassandra)
+- Four distributed system architectural patterns (https://www.youtube.com/watch?v=BO761Fj6HH8)
